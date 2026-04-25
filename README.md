@@ -7,7 +7,7 @@ A Claude Code skill that runs the Pricing Authority Diagnostic interactively —
 ## Install
 
 ```
-claude install github:petrichorprojects/petrichor-pricing-authority
+git clone https://github.com/petrichorprojects/petrichor-pricing-authority ~/.claude/skills/pricing-authority
 ```
 
 ## Run
